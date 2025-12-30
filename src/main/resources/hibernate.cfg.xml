@@ -1,0 +1,21 @@
+<hibernate-configuration xmlns="http://www.hibernate.org/xsd/orm/cfg">
+    <session-factory>
+
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver </property>
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/Allmeen</property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password">2022</property>
+
+        <!-- the below code of update will create the table if it does not exist but if create is used it will create the table everytime-->
+      <!-- <property name="hibernate.hbm2ddl.auto">update</property> -->
+
+        <property name="hibernate.hbm2ddl.auto">create</property>
+
+
+        <!--the below code will show the sql code in the console which your code runs-->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+
+    </session-factory>
+</hibernate-configuration>
